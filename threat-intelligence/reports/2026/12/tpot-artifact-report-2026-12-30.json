@@ -1,0 +1,679 @@
+{
+  "wazuh": {
+    "source": "wazuh",
+    "summary": {
+      "severity": {
+        "low": 25515,
+        "high": 216,
+        "medium": 1491,
+        "critical": 0,
+        "informational": 0
+      },
+      "total_alerts": 27222,
+      "geolocated_alerts": 487,
+      "attack_related_alerts": 15006,
+      "honeypot_interactions": 17172,
+      "authentication_failures": 3999,
+      "authentication_successes": 249,
+      "country_coverage_percent": 1.79
+    },
+    "top_rules": [
+      {
+        "agents": [
+          {
+            "name": "tpot",
+            "alerts": 9963
+          }
+        ],
+        "rule_id": "110205",
+        "alert_count": 9963,
+        "description": "T-Pot Honeytrap received a payload from [IP address]",
+        "highest_level": 6
+      },
+      {
+        "agents": [
+          {
+            "name": "tpot",
+            "alerts": 5476
+          }
+        ],
+        "rule_id": "110204",
+        "alert_count": 5476,
+        "description": "T-Pot Honeytrap connection from [IP address] to port 5901",
+        "highest_level": 4
+      },
+      {
+        "agents": [
+          {
+            "name": "tpot",
+            "alerts": 4128
+          }
+        ],
+        "rule_id": "110101",
+        "alert_count": 4128,
+        "description": "Cowrie SSH connection from [IP address].",
+        "highest_level": 3
+      },
+      {
+        "agents": [
+          {
+            "name": "tpot",
+            "alerts": 3999
+          }
+        ],
+        "rule_id": "110102",
+        "alert_count": 3999,
+        "description": "Cowrie failed login from [IP address] using username root.",
+        "highest_level": 5
+      },
+      {
+        "agents": [
+          {
+            "name": "tpot",
+            "alerts": 649
+          }
+        ],
+        "rule_id": "110104",
+        "alert_count": 649,
+        "description": "Cowrie captured a command from [IP address]: (40+2",
+        "highest_level": 7
+      },
+      {
+        "agents": [
+          {
+            "name": "tpot",
+            "alerts": 532
+          }
+        ],
+        "rule_id": "110201",
+        "alert_count": 532,
+        "description": "T-Pot Dionaea pptpd connection from [IP address] to port 1723",
+        "highest_level": 4
+      },
+      {
+        "agents": [
+          {
+            "name": "tpot",
+            "alerts": 389
+          }
+        ],
+        "rule_id": "110219",
+        "alert_count": 389,
+        "description": "T-Pot CiscoASA web activity from [IP address]: \"GET /+CSCOE+/logon.html HTTP/1.1\" 302 -",
+        "highest_level": 4
+      },
+      {
+        "agents": [
+          {
+            "name": "tpot",
+            "alerts": 369
+          }
+        ],
+        "rule_id": "110207",
+        "alert_count": 369,
+        "description": "T-Pot SentryPeer SIP activity from [IP address]:10067, method INVITE",
+        "highest_level": 5
+      },
+      {
+        "agents": [
+          {
+            "name": "wazuh",
+            "alerts": 283
+          }
+        ],
+        "rule_id": "2904",
+        "alert_count": 283,
+        "description": "Dpkg (Debian Package) half configured.",
+        "highest_level": 7
+      },
+      {
+        "agents": [
+          {
+            "name": "tpot",
+            "alerts": 174
+          },
+          {
+            "name": "wazuh",
+            "alerts": 5
+          }
+        ],
+        "rule_id": "533",
+        "alert_count": 179,
+        "description": "Listened ports status (netstat) changed (new port opened or closed).",
+        "highest_level": 7
+      },
+      {
+        "agents": [
+          {
+            "name": "wazuh",
+            "alerts": 174
+          }
+        ],
+        "rule_id": "2902",
+        "alert_count": 174,
+        "description": "New dpkg (Debian Package) installed.",
+        "highest_level": 7
+      },
+      {
+        "agents": [
+          {
+            "name": "tpot",
+            "alerts": 138
+          },
+          {
+            "name": "wazuh",
+            "alerts": 2
+          }
+        ],
+        "rule_id": "5501",
+        "alert_count": 140,
+        "description": "PAM: Login session opened.",
+        "highest_level": 3
+      },
+      {
+        "agents": [
+          {
+            "name": "tpot",
+            "alerts": 133
+          }
+        ],
+        "rule_id": "110213",
+        "alert_count": 133,
+        "description": "T-Pot RDP connection from [IP address] to port 3389.",
+        "highest_level": 4
+      },
+      {
+        "agents": [
+          {
+            "name": "tpot",
+            "alerts": 127
+          },
+          {
+            "name": "wazuh",
+            "alerts": 2
+          }
+        ],
+        "rule_id": "5502",
+        "alert_count": 129,
+        "description": "PAM: Login session closed.",
+        "highest_level": 3
+      },
+      {
+        "agents": [
+          {
+            "name": "wazuh",
+            "alerts": 80
+          },
+          {
+            "name": "tpot",
+            "alerts": 2
+          }
+        ],
+        "rule_id": "510",
+        "alert_count": 82,
+        "description": "Host-based anomaly detection event (rootcheck).",
+        "highest_level": 7
+      },
+      {
+        "agents": [
+          {
+            "name": "tpot",
+            "alerts": 77
+          }
+        ],
+        "rule_id": "110223",
+        "alert_count": 77,
+        "description": "T-Pot HoneyAML received  request from  to  on port .",
+        "highest_level": 5
+      },
+      {
+        "agents": [
+          {
+            "name": "tpot",
+            "alerts": 71
+          }
+        ],
+        "rule_id": "110106",
+        "alert_count": 71,
+        "description": "Cowrie detected repeated failed logins from [IP address].",
+        "highest_level": 10
+      },
+      {
+        "agents": [
+          {
+            "name": "tpot",
+            "alerts": 69
+          },
+          {
+            "name": "wazuh",
+            "alerts": 1
+          }
+        ],
+        "rule_id": "5715",
+        "alert_count": 70,
+        "description": "sshd: authentication success.",
+        "highest_level": 3
+      },
+      {
+        "agents": [
+          {
+            "name": "tpot",
+            "alerts": 69
+          }
+        ],
+        "rule_id": "110108",
+        "alert_count": 69,
+        "description": "Cowrie captured suspicious execution or staging activity from [IP address]: >/var/run/.x&&cd /var/run;>/mnt/.x&&cd /mnt;>/usr/.x&&cd /usr;>/dev/.x&&cd /dev;>/dev/shm/.x&&cd /dev/shm;>/tmp/.x&&cd /tmp;>/var/.x&&cd /var;/bin/busybox echo -e '\\x4c\\x5a\\x51\\x4e\\x54\\x51'",
+        "highest_level": 12
+      },
+      {
+        "agents": [
+          {
+            "name": "tpot",
+            "alerts": 61
+          }
+        ],
+        "rule_id": "110221",
+        "alert_count": 61,
+        "description": "T-Pot CiscoASA detected configuration discovery from [IP address]: \"GET /appGet.cgi?hook=get_cfg_clientlist() HTTP/1.1\" 404 -",
+        "highest_level": 7
+      },
+      {
+        "agents": [
+          {
+            "name": "tpot",
+            "alerts": 46
+          }
+        ],
+        "rule_id": "110216",
+        "alert_count": 46,
+        "description": "T-Pot Mailoney received SMTP command from [IP address]: \r",
+        "highest_level": 4
+      },
+      {
+        "agents": [
+          {
+            "name": "tpot",
+            "alerts": 39
+          }
+        ],
+        "rule_id": "110103",
+        "alert_count": 39,
+        "description": "Cowrie accepted login from [IP address] using username Accept-Language: en-US;q=0.6,en;q=0.4.",
+        "highest_level": 10
+      },
+      {
+        "agents": [
+          {
+            "name": "tpot",
+            "alerts": 36
+          }
+        ],
+        "rule_id": "110212",
+        "alert_count": 36,
+        "description": "T-Pot Honeytrap detected repeated payload activity from [IP address].",
+        "highest_level": 10
+      },
+      {
+        "agents": [
+          {
+            "name": "tpot",
+            "alerts": 36
+          }
+        ],
+        "rule_id": "110220",
+        "alert_count": 36,
+        "description": "T-Pot CiscoASA captured a login request from [IP address]: \"POST /login.cgi HTTP/1.1\" 200 -",
+        "highest_level": 8
+      },
+      {
+        "agents": [
+          {
+            "name": "tpot",
+            "alerts": 28
+          }
+        ],
+        "rule_id": "110215",
+        "alert_count": 28,
+        "description": "T-Pot MiniPrint event: connection, action open_conn, Connection opened",
+        "highest_level": 4
+      },
+      {
+        "agents": [
+          {
+            "name": "tpot",
+            "alerts": 19
+          }
+        ],
+        "rule_id": "110209",
+        "alert_count": 19,
+        "description": "T-Pot Conpot IEC104 event from [IP address]: CONNECTION_LOST",
+        "highest_level": 5
+      },
+      {
+        "agents": [
+          {
+            "name": "tpot",
+            "alerts": 13
+          }
+        ],
+        "rule_id": "592",
+        "alert_count": 13,
+        "description": "Log file size reduced.",
+        "highest_level": 8
+      },
+      {
+        "agents": [
+          {
+            "name": "wazuh",
+            "alerts": 8
+          }
+        ],
+        "rule_id": "2901",
+        "alert_count": 8,
+        "description": "New dpkg (Debian Package) requested to install.",
+        "highest_level": 3
+      },
+      {
+        "agents": [
+          {
+            "name": "wazuh",
+            "alerts": 7
+          }
+        ],
+        "rule_id": "2903",
+        "alert_count": 7,
+        "description": "Dpkg (Debian Package) removed.",
+        "highest_level": 7
+      },
+      {
+        "agents": [
+          {
+            "name": "wazuh",
+            "alerts": 3
+          }
+        ],
+        "rule_id": "502",
+        "alert_count": 3,
+        "description": "Wazuh server started.",
+        "highest_level": 3
+      },
+      {
+        "agents": [
+          {
+            "name": "tpot",
+            "alerts": 2
+          }
+        ],
+        "rule_id": "110208",
+        "alert_count": 2,
+        "description": "T-Pot SentryPeer detected SIP scanner friendly-scanner from [IP address]:10279",
+        "highest_level": 7
+      },
+      {
+        "agents": [
+          {
+            "name": "tpot",
+            "alerts": 2
+          }
+        ],
+        "rule_id": "110211",
+        "alert_count": 2,
+        "description": "T-Pot Dionaea detected a connection burst from [IP address].",
+        "highest_level": 9
+      },
+      {
+        "agents": [
+          {
+            "name": "tpot",
+            "alerts": 2
+          }
+        ],
+        "rule_id": "503",
+        "alert_count": 2,
+        "description": "Wazuh agent started.",
+        "highest_level": 3
+      },
+      {
+        "agents": [
+          {
+            "name": "tpot",
+            "alerts": 2
+          }
+        ],
+        "rule_id": "591",
+        "alert_count": 2,
+        "description": "Log file rotated.",
+        "highest_level": 3
+      },
+      {
+        "agents": [
+          {
+            "name": "tpot",
+            "alerts": 1
+          }
+        ],
+        "rule_id": "110218",
+        "alert_count": 1,
+        "description": "T-Pot Mailoney detected repeated SMTP activity from one source.",
+        "highest_level": 9
+      },
+      {
+        "agents": [
+          {
+            "name": "tpot",
+            "alerts": 1
+          }
+        ],
+        "rule_id": "110222",
+        "alert_count": 1,
+        "description": "T-Pot CiscoASA detected repeated web requests from one source.",
+        "highest_level": 9
+      },
+      {
+        "agents": [
+          {
+            "name": "tpot",
+            "alerts": 1
+          }
+        ],
+        "rule_id": "110226",
+        "alert_count": 1,
+        "description": "T-Pot HoneyAML detected repeated web requests from one source.",
+        "highest_level": 10
+      },
+      {
+        "agents": [
+          {
+            "name": "tpot",
+            "alerts": 1
+          }
+        ],
+        "rule_id": "202",
+        "alert_count": 1,
+        "description": "Agent event queue is 90% full.",
+        "highest_level": 7
+      },
+      {
+        "agents": [
+          {
+            "name": "tpot",
+            "alerts": 1
+          }
+        ],
+        "rule_id": "205",
+        "alert_count": 1,
+        "description": "Agent event queue is back to normal load.",
+        "highest_level": 3
+      },
+      {
+        "agents": [
+          {
+            "name": "tpot",
+            "alerts": 1
+          }
+        ],
+        "rule_id": "506",
+        "alert_count": 1,
+        "description": "Wazuh agent stopped.",
+        "highest_level": 3
+      }
+    ],
+    "window_end": "2026-12-30T13:55:05Z",
+    "report_date": "2026-12-30",
+    "generated_at": "2026-12-30T13:55:05Z",
+    "window_start": "2026-12-29T13:55:05Z",
+    "mitre_tactics": [
+      {
+        "alerts": 211,
+        "tactic": "Defense Evasion"
+      },
+      {
+        "alerts": 210,
+        "tactic": "Initial Access"
+      },
+      {
+        "alerts": 210,
+        "tactic": "Persistence"
+      },
+      {
+        "alerts": 210,
+        "tactic": "Privilege Escalation"
+      },
+      {
+        "alerts": 71,
+        "tactic": "Credential Access"
+      },
+      {
+        "alerts": 70,
+        "tactic": "Lateral Movement"
+      },
+      {
+        "alerts": 69,
+        "tactic": "Execution"
+      },
+      {
+        "alerts": 13,
+        "tactic": "Impact"
+      }
+    ],
+    "top_countries": [
+      {
+        "alerts": 26735,
+        "country": "Unknown"
+      },
+      {
+        "alerts": 136,
+        "country": "Azerbaijan"
+      },
+      {
+        "alerts": 96,
+        "country": "United Kingdom"
+      },
+      {
+        "alerts": 84,
+        "country": "Romania"
+      },
+      {
+        "alerts": 52,
+        "country": "Singapore"
+      },
+      {
+        "alerts": 48,
+        "country": "Russia"
+      },
+      {
+        "alerts": 46,
+        "country": "United States"
+      },
+      {
+        "alerts": 9,
+        "country": "China"
+      },
+      {
+        "alerts": 4,
+        "country": "Ireland"
+      },
+      {
+        "alerts": 3,
+        "country": "Central African Republic"
+      },
+      {
+        "alerts": 3,
+        "country": "South Africa"
+      },
+      {
+        "alerts": 2,
+        "country": "Bulgaria"
+      },
+      {
+        "alerts": 2,
+        "country": "Canada"
+      },
+      {
+        "alerts": 1,
+        "country": "Belgium"
+      },
+      {
+        "alerts": 1,
+        "country": "Georgia"
+      }
+    ],
+    "mitre_techniques": [
+      {
+        "alerts": 210,
+        "technique": "Valid Accounts"
+      },
+      {
+        "alerts": 71,
+        "technique": "Brute Force"
+      },
+      {
+        "alerts": 70,
+        "technique": "Remote Services"
+      },
+      {
+        "alerts": 69,
+        "technique": "Command and Scripting Interpreter"
+      },
+      {
+        "alerts": 13,
+        "technique": "Stored Data Manipulation"
+      },
+      {
+        "alerts": 1,
+        "technique": "Disable or Modify Tools"
+      }
+    ],
+    "attack_categories": {
+      "malware": 69,
+      "web_attack": 77,
+      "smtp_attack": 0,
+      "network_scan": 2,
+      "network_attack": 9999,
+      "reconnaissance": 67,
+      "payload_delivery": 9999,
+      "command_execution": 718,
+      "authentication_failure": 3999
+    },
+    "export_schema_version": 1
+  },
+  "summary": {
+    "known_count": 0,
+    "artifact_count": 0,
+    "uploaded_count": 0,
+    "malicious_count": 0,
+    "suspicious_count": 0,
+    "lookup_error_count": 0
+  },
+  "artifacts": [],
+  "window_end": "2026-12-30T14:15:05.044Z",
+  "report_date": "2026-12-30",
+  "generated_at": "2026-12-30T14:15:05.102Z",
+  "window_start": "2026-12-29T14:15:05.044Z",
+  "security_onion": {
+    "status": "planned",
+    "integrated": false
+  },
+  "report_schema_version": 2
+}
